@@ -1,0 +1,5 @@
+name,email,phone,current_company,title
+Priya Sharma,priya.sharma@example.com,9876543210,Initech,Backend Engineer
+Daniel Cole,daniel.cole@example.com,+1 415-555-0199,Globex,Site Reliability Engineer
+Mina Tran,mina.tran@example.com,,Acme Corp,Product Designer
+Garbage Row,,,,

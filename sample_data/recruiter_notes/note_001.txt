@@ -1,0 +1,9 @@
+Quick call notes - 06/12/2026
+
+Candidate: Priya Sharma
+Spoke for 20 min. Strong backend background, currently at Initech.
+Mentioned hands-on with Python, Docker, and some k8s exposure at her last role.
+Comfortable with Postgres. Reachable on +91 98765 43210 if we need a follow-up,
+though I'd double check that against the recruiter sheet.
+
+Seems like a strong fit for the backend platform team.

@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "candidate_name": "Priya Sharma",
+      "contact_email": "priya.sharma@example.com",
+      "mobile": "9876543210",
+      "employer": "Initech",
+      "job_title": "Senior Backend Engineer",
+      "location_str": "Bengaluru, Karnataka, India",
+      "edu_history": [
+        { "school": "G.L. Bajaj Institute of Technology", "degree_name": "B.Tech", "major": "Computer Science", "grad_year": 2019 }
+      ],
+      "work_history": [
+        { "employer": "Initech", "job_title": "Backend Engineer", "start_date": "2019-07", "end_date": "Present", "notes": "Owns payments microservice" }
+      ]
+    },
+    {
+      "candidate_name": "Arjun Mehta",
+      "contact_email": "arjun.mehta@example.com",
+      "mobile": "+91 98765 11122",
+      "employer": "Hooli",
+      "job_title": "Data Engineer",
+      "location_str": "us",
+      "edu_history": [
+        { "school": "IIT Delhi", "degree_name": "B.Tech", "major": "Electrical Engineering", "grad_year": "not-a-year" }
+      ],
+      "work_history": []
+    },
+    {
+      "candidate_name": "Broken Entry No Email",
+      "contact_email": "",
+      "mobile": "not-a-real-number",
+      "employer": null,
+      "job_title": null
+    }
+  ]
+}

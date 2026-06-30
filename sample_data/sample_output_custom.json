@@ -1,0 +1,541 @@
+[
+  {
+    "full_name": "Priya Sharma",
+    "primary_email": "priya.sharma@example.com",
+    "phone": "+919876543210",
+    "skills": [
+      "Python",
+      "Kubernetes",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "overall_confidence": 0.8,
+    "provenance": [
+      {
+        "field": "_merge",
+        "source": "notes:note_001.txt",
+        "method": "fuzzy-merge",
+        "value": "low_confidence_merge",
+        "confidence": 1.0,
+        "note": "identity resolved via fuzzy name+company match"
+      },
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Priya Sharma",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "full_name",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "Priya Sharma",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "full_name",
+        "source": "notes:note_001.txt",
+        "method": "regex-extract",
+        "value": "Priya Sharma",
+        "confidence": 0.2975,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "priya.sharma@example.com",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "priya.sharma@example.com",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "9876543210",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "9876543210",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "notes:note_001.txt",
+        "method": "regex-extract",
+        "value": "+91 98765 43210",
+        "confidence": 0.2975,
+        "note": null
+      },
+      {
+        "field": "location",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "Bengaluru, Karnataka, India",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_001.txt",
+        "method": "nlp-extract",
+        "value": "Python",
+        "confidence": 0.2975,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_001.txt",
+        "method": "nlp-extract",
+        "value": "Kubernetes",
+        "confidence": 0.2975,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_001.txt",
+        "method": "nlp-extract",
+        "value": "Docker",
+        "confidence": 0.2975,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_001.txt",
+        "method": "nlp-extract",
+        "value": "PostgreSQL",
+        "confidence": 0.2975,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "{'company': 'Initech', 'title': 'Backend Engineer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "{'company': 'Initech', 'title': 'Senior Backend Engineer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "{'company': 'Initech', 'title': 'Backend Engineer', 'start': '2019-07', 'end': 'Present', 'summary': 'Owns payments microservice'}",
+        "confidence": 0.85,
+        "note": "current/ongoing (no end date)"
+      },
+      {
+        "field": "education",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "{'institution': 'G.L. Bajaj Institute of Technology', 'degree': 'B.Tech', 'field': 'Computer Science', 'end_year': 2019}",
+        "confidence": 0.85,
+        "note": null
+      }
+    ]
+  },
+  {
+    "full_name": "Daniel Cole",
+    "primary_email": "daniel.cole@example.com",
+    "phone": "+14155550199",
+    "skills": [],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Daniel Cole",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "daniel.cole@example.com",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "+1 415-555-0199",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "{'company': 'Globex', 'title': 'Site Reliability Engineer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  },
+  {
+    "full_name": "Mina Tran",
+    "primary_email": "mina.tran@example.com",
+    "phone": "+16285550173",
+    "skills": [
+      "React",
+      "SQL",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
+    "overall_confidence": 0.72,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Mina Tran",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "full_name",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "regex-extract",
+        "value": "Mina Tran",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "mina.tran@example.com",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "regex-extract",
+        "value": "mina.tran@example.com",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "regex-extract",
+        "value": "+1 (628) 555-0173",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "links.github",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "regex-extract",
+        "value": "https://github.com/minatran-designs",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "links.linkedin",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "regex-extract",
+        "value": "https://linkedin.com/in/minatran",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "nlp-extract",
+        "value": "React",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "nlp-extract",
+        "value": "SQL",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "nlp-extract",
+        "value": "TypeScript",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "nlp-extract",
+        "value": "HTML",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "resume:resume_mina_tran.pdf",
+        "method": "nlp-extract",
+        "value": "CSS",
+        "confidence": 0.45,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "{'company': 'Acme Corp', 'title': 'Product Designer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  },
+  {
+    "full_name": "Arjun Mehta",
+    "primary_email": "arjun.mehta@example.com",
+    "phone": "+919876511122",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "HCL"
+    ],
+    "overall_confidence": 0.747,
+    "provenance": [
+      {
+        "field": "_merge",
+        "source": "github:arjunmehta-dev",
+        "method": "fuzzy-merge",
+        "value": "low_confidence_merge",
+        "confidence": 1.0,
+        "note": "identity resolved via fuzzy name+company match"
+      },
+      {
+        "field": "full_name",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "Arjun Mehta",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "full_name",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "Arjun Mehta",
+        "confidence": 0.4675,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "arjun.mehta@example.com",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "+91 98765 11122",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "headline",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "Data engineer. Pipelines, Spark, and the occasional ML side project.",
+        "confidence": 0.4675,
+        "note": null
+      },
+      {
+        "field": "location",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "us",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "location",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "New Delhi, India",
+        "confidence": 0.4675,
+        "note": null
+      },
+      {
+        "field": "links.github",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "https://github.com/arjunmehta-dev",
+        "confidence": 0.4675,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "Python",
+        "confidence": 0.4675,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "TypeScript",
+        "confidence": 0.3825,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "github:arjunmehta-dev",
+        "method": "api-fetch",
+        "value": "HCL",
+        "confidence": 0.3825,
+        "note": "unmapped: not in canonical skill taxonomy"
+      },
+      {
+        "field": "experience",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "{'company': 'Hooli', 'title': 'Data Engineer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "education",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "{'institution': 'IIT Delhi', 'degree': 'B.Tech', 'field': 'Electrical Engineering', 'end_year': 'not-a-year'}",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "education",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "not-a-year",
+        "confidence": 0.0,
+        "note": "unparseable end_year 'not-a-year', kept null"
+      }
+    ]
+  },
+  {
+    "full_name": "Garbage Row",
+    "primary_email": null,
+    "phone": null,
+    "skills": [],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Garbage Row",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  },
+  {
+    "full_name": "Broken Entry No Email",
+    "primary_email": null,
+    "phone": null,
+    "skills": [],
+    "overall_confidence": 0.425,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "Broken Entry No Email",
+        "confidence": 0.85,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "ats-json:ats_export.json",
+        "method": "direct",
+        "value": "not-a-real-number",
+        "confidence": 0.0,
+        "note": "could not normalize phone to E.164: 'not-a-real-number'"
+      }
+    ]
+  },
+  {
+    "full_name": null,
+    "primary_email": null,
+    "phone": null,
+    "skills": [
+      "React",
+      "AWS",
+      "Machine Learning",
+      "TypeScript"
+    ],
+    "overall_confidence": 0.35,
+    "provenance": [
+      {
+        "field": "skills",
+        "source": "notes:note_002.txt",
+        "method": "nlp-extract",
+        "value": "React",
+        "confidence": 0.35,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_002.txt",
+        "method": "nlp-extract",
+        "value": "AWS",
+        "confidence": 0.35,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_002.txt",
+        "method": "nlp-extract",
+        "value": "Machine Learning",
+        "confidence": 0.35,
+        "note": null
+      },
+      {
+        "field": "skills",
+        "source": "notes:note_002.txt",
+        "method": "nlp-extract",
+        "value": "TypeScript",
+        "confidence": 0.35,
+        "note": null
+      }
+    ]
+  }
+]

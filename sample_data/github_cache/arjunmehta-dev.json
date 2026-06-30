@@ -1,0 +1,15 @@
+{
+  "login": "arjunmehta-dev",
+  "name": "Arjun Mehta",
+  "email": null,
+  "bio": "Data engineer. Pipelines, Spark, and the occasional ML side project.",
+  "location": "New Delhi, India",
+  "html_url": "https://github.com/arjunmehta-dev",
+  "_repos": [
+    {"name": "spark-etl-toolkit", "language": "Python"},
+    {"name": "airflow-dags", "language": "Python"},
+    {"name": "ml-feature-store", "language": "Python"},
+    {"name": "dashboard-ui", "language": "TypeScript"},
+    {"name": "infra-terraform", "language": "HCL"}
+  ]
+}

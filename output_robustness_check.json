@@ -1,0 +1,232 @@
+[
+  {
+    "candidate_id": "a08423a4-c74a-552d-8a0b-0574f51afef4",
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@example.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Initech",
+        "title": "Backend Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Priya Sharma",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "priya.sharma@example.com",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "9876543210",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "{'company': 'Initech', 'title': 'Backend Engineer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  },
+  {
+    "candidate_id": "9f07be50-d865-5d1f-8ed2-3bbbc93a54e8",
+    "full_name": "Daniel Cole",
+    "emails": [
+      "daniel.cole@example.com"
+    ],
+    "phones": [
+      "+14155550199"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Globex",
+        "title": "Site Reliability Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Daniel Cole",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "daniel.cole@example.com",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "phones",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "+1 415-555-0199",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "{'company': 'Globex', 'title': 'Site Reliability Engineer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  },
+  {
+    "candidate_id": "20833cf5-ce10-5a70-89f7-89e8aaebf3fe",
+    "full_name": "Mina Tran",
+    "emails": [
+      "mina.tran@example.com"
+    ],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Product Designer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Mina Tran",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "emails",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "mina.tran@example.com",
+        "confidence": 0.9,
+        "note": null
+      },
+      {
+        "field": "experience",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "{'company': 'Acme Corp', 'title': 'Product Designer', 'start': None, 'end': None, 'summary': None}",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  },
+  {
+    "candidate_id": "815ee6e1-9667-5a27-8102-8c824c39bfeb",
+    "full_name": "Garbage Row",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [],
+    "education": [],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:recruiters.csv",
+        "method": "direct",
+        "value": "Garbage Row",
+        "confidence": 0.9,
+        "note": null
+      }
+    ]
+  }
+]
